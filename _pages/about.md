@@ -10,7 +10,7 @@ I'm Christon, a machine learning engineer and solution architect based in Munich
 
 At [Cloudflight](https://www.cloudflight.io) I'm a Senior Machine Learning Engineer. Most of my time goes to aerospace: for an aircraft engine manufacturer I architected a live engine health monitoring platform on Databricks, and I now lead an AI-based failure diagnosis that checks which engine alerts actually matter.
 
-Before that I worked across very different domains: clinical NLP and patient record consolidation for Siemens Healthineers, an enterprise knowledge-graph platform with private-cloud LLMs adopted by the German Federal Ministry of Education and BDO, a Whisper-based transcription service for NTU Singapore, and several generative AI proofs of concept. See [projects](/projects/) for details.
+Before that I worked across very different domains: clinical NLP and patient record consolidation for a medical technology company, an enterprise knowledge-graph platform with private-cloud LLMs adopted by public sector and professional services clients, a Whisper-based transcription service for a university in Singapore, and several generative AI proofs of concept. See [projects](/projects/) for details.
 
 ## How I got here
 
