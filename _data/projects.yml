@@ -43,7 +43,7 @@
   stack: [Databricks, PySpark, Delta Lake, H3]
 
 - title: Computer vision for print complaints
-  client: WIRmachenDRUCK
+  client: E-commerce client (online printing)
   role: ML Engineer / Solution Architect
   period: 2024
   summary: A proof of concept that counts particles on photos of complained print products, so claims can be assessed faster and with less manual work.
@@ -53,7 +53,7 @@
   stack: [Python, TensorFlow, Hugging Face, YOLO]
 
 - title: RAG service assistant
-  client: WIRmachenDRUCK
+  client: E-commerce client (online printing)
   role: ML Engineer / Solution Architect
   period: 2024
   summary: A proof of concept for a retrieval-augmented chatbot that answers questions from internal know-how.
@@ -62,8 +62,8 @@
     - Designed the RAG architecture, from ingestion and chunking to embeddings, retrieval and generation.
   stack: [Python, Llama 3, LangChain, LlamaIndex, Chroma]
 
-- title: Anything to order
-  client: Holz-Marberger
+- title: Order automation from email and voice
+  client: Wholesale client (timber trade)
   role: ML Engineer
   period: 2024
   summary: An AI workflow that turns customer order emails into structured orders, later extended to voice and free text.
@@ -73,7 +73,7 @@
   stack: [Python, LLMs, Whisper, Azure ML]
 
 - title: Enterprise knowledge-graph platform
-  client: German Federal Ministry of Education, BDO Group
+  client: Public sector and professional services clients
   role: Lead ML Engineer / Architect
   period: 2023 – 2024
   summary: Intelligent search, personalised learning paths and decision support with private-cloud LLMs. The same technology was reused for tax form extraction.
@@ -84,7 +84,7 @@
   stack: [Python, FastAPI, BERT, Llama 2/3, MLflow, MinIO, Docker, Jenkins, MongoDB]
 
 - title: Lecture transcription service
-  client: Nanyang Technological University Singapore
+  client: University client (Singapore)
   role: ML Engineer
   period: 2023
   summary: Speech-to-text for full lecture videos using OpenAI Whisper.
@@ -93,7 +93,7 @@
   stack: [Python, Whisper, RabbitMQ, Docker, Redis]
 
 - title: Patient record consolidation
-  client: Siemens Healthineers
+  client: Healthcare client (medical technology)
   role: ML Engineer
   period: 2022 – 2023
   summary: Patient data is fragmented across visits and sources. This system consolidates records into one patient history, towards a digital twin of the patient journey.
